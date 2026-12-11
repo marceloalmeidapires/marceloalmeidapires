@@ -1,22 +1,22 @@
 # Marcelo Almeida Pires
 
-**Delivery Manager | IT Operations & Service Delivery | Empreendedor digital**
+**Delivery Manager | IT Operations & Service Delivery | Digital entrepreneur**
 
-Sou Delivery Manager com trajetória que vai do suporte bilíngue (EN/PT/ES) à gestão de operações de TI — SLA, contratos e sucesso do cliente. Em paralelo, construo produtos e conteúdo com IA.
+I'm a Delivery Manager whose career spans bilingual support (EN/PT/ES) to IT operations management — SLAs, contracts and customer success. In parallel, I build products and content with AI.
 
-## 🚀 Projetos em destaque
+## 🚀 Featured projects
 
-- **Caderno da Forja** — devocional digital de 40 dias para maridos (produto na Hotmart) · https://go.hotmart.com/F108812563N
-- **Portal da Forja** — portal em construção: devocional, curso, acompanhamento e encontros mensais · portaldaforja.com.br
-- **Canais no YouTube** — Viva Sua Melhor Versão (https://www.youtube.com/@VivaSuaMelhorVersao) · Novelinha das Frutas · Fala de Treino | Cortes
-- **Meu Editor** — editor web de vídeo, imagem e áudio
-- **CRM Pessoal** — hub pessoal de agenda, finanças e projetos
-- **Projeto Jarvis** — agente de IA pessoal (2027)
+- **Caderno da Forja** — 40-day digital devotional for husbands (product on Hotmart) · https://go.hotmart.com/F108812563N
+- **Portal da Forja** — portal under construction: devotional, course, mentoring and monthly meetings · portaldaforja.com.br
+- **YouTube channels** — Viva Sua Melhor Versão (https://www.youtube.com/@VivaSuaMelhorVersao) · Novelinha das Frutas · Fala de Treino | Cortes
+- **Meu Editor** — web editor for video, image and audio
+- **CRM Pessoal** — personal hub for calendar, finances and projects
+- **Projeto Jarvis** — personal AI agent (2027)
 
-## 🛠️ Stack e ferramentas
+## 🛠️ Stack and tools
 
-ServiceNow · Jira · Microsoft 365 · Active Directory · Zendesk · Automação e IA aplicada a operações de TI
+ServiceNow · Jira · Microsoft 365 · Active Directory · Zendesk · Automation and AI applied to IT operations
 
-## 📫 Contato
+## 📬 Contact
 
 - LinkedIn: https://www.linkedin.com/in/marceloalmeidapires
